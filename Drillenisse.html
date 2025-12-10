@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Who The Fuck Is My Drillenis? 2025</title>
+    <title2> Af Bjørn Nielsen</title2>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #fafafa;
+        color: #222;
+        text-align: center;
+        margin: 0;
+        padding: 20px;
+    }
+    h1 {
+        font-size: 2rem;
+        margin-bottom: 10px;
+    }
+    .countdown {
+        font-size: 1.3rem;
+        margin-bottom: 30px;
+        font-weight: bold;
+    }
+    .section {
+        margin: 20px auto;
+        max-width: 600px;
+        text-align: left;
+        background: #fff;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+    .name.red {
+        color: red;
+        font-weight: bold;
+    }
+    .name.green {
+        color: green;
+        font-weight: bold;
+    }
+    ul {
+        list-style: none;
+        padding: 0;
+    }
+    li {
+        padding: 4px 0;
+    }
+</style>
+</head>
+<body>
+
+<h1>🎅🏻Who The Fuck Is My Drillenis? 2025🎅🏻</h1>
+<div class="countdown" id="countdown"></div>
+<img src="drillenisse.png" alt=width="400" height="300">
+<div class="section">
+    <h2>Udelukket</h2>
+    <ul>
+        <li class="name red">Bjørn Bille Koch Nielsen (Mig)</li>
+        <li class="name red">Caroline Ellegaard Korsholm Nielsen</li>
+        <li class="name red">Emil Victor Salskov Jakobsen</li>
+        <li class="name red">Frey Palmkvist Klittum</li>
+        <li class="name red">Kresten Bernhard Møllevang Nielsen</li>
+        <li class="name red">Magnus Rasmus Albrekt Nielsen</li>
+        <li class="name red">Malthe Brink Markussen</li>
+        <li class="name red">Sebastian Kildemark Lejre</li>
+        <li class="name red">Silas Gren Rørbye</li>
+         <li class="name red">Sedra Shekho</li>
+        <li class="name red">Thor Beck</li>
+        <li class="name red">Wilma Kristine Zachodnik</li>
+        <li class="name red">Zilpa Dorthea Luca</li>
+    </ul>
+</div>
+
+<div class="section">
+    <h2>Ikke udelukket</h2>
+    <ul>
+        <li class="name green">Alma Green Andersen</li>
+        <li class="name green">Clara Karup Egede Colberg</li>
+        <li class="name green">Emma Sølvy Vollen Mathiesen</li>
+        <li class="name green">Freja Wayne Callesen</li>
+        <li class="name green">Ida Bruun Østergaard</li>
+        <li class="name green">Josephine Ankjær Fafara</li>
+        <li class="name green">Julie Bylov Jørgensen</li>
+        <li class="name green">Karla Elvira Petersen</li>
+        <li class="name green">Lea Korsbek Berg</li>
+        <li class="name green">Liva Bertram</li>
+        <li class="name green">Marie Farø Buur Andersen</li>
+        <li class="name green">Nanna Bjørklund Johansen</li>
+        <li class="name green">Nata Njie-Kristensen</li>
+       
+        
+    </ul>
+</div>
+
+<div class="section">
+    <h2>Mistænkte</h2>
+    <ul>
+        <li class="name" style="color: goldenrod; font-weight: bold;">Nata Njie-Kristensen</li>
+        <li class="name" style="color: goldenrod; font-weight: bold;">Karla Elvira Petersen</li>
+        <li class="name" style="color: goldenrod; font-weight: bold;">Alma Green Andersen</li>
+    </ul>
+</div>
+
+<div class="section">
+    <h2>Gaver modtaget🎁</h2>
+    <ul>
+        <li>Gifflar <3 (overleveret af Annabell)</li>
+    </ul>
+</div>
+
+<script>
+function updateCountdown() {
+const target = new Date("2025-12-19T13:25:00");
+const now = new Date();
+const diff = target - now;
+const days = Math.ceil(diff / (1000 * 60 * 60 * 24));
+document.getElementById("countdown").innerText = `Dage tilbage: ${days}`;
+}
+updateCountdown();
+setInterval(updateCountdown, 86400000);
+</script>
+
+
+<!-- Procent udelukket auto beregning -->
+<div class="section">
+<h2>Procent udelukket</h2>
+<div id="percentBox" style="font-size: 1.4rem; font-weight: bold;"></div>
+</div>
+
+
+<script>
+function updatePercentageAuto() {
+const redNames = document.querySelectorAll('.name.red').length;
+const totalNames = document.querySelectorAll('.section ul li').length - document.querySelectorAll('.section h2 + ul li').length + document.querySelectorAll('.name').length;
+
+
+// Simpler: count all .name elements
+const total = document.querySelectorAll('.name').length;
+const procent = ((redNames / total) * 100).toFixed(1);
+document.getElementById('percentBox').innerText = `${procent}% udelukket`;
+}
+
+
+updatePercentageAuto();
+</script>
+
+
+</body>
+</html>
+
+</body>
+</html>
